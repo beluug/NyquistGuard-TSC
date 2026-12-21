@@ -55,7 +55,7 @@ package are the canonical numerical source for the accompanying manuscript draft
 
 Please cite the accompanying NyquistGuard-TSC manuscript when a public article record
 is available, and cite every original dataset according to its repository terms. The
-code in this package is released under the MIT License. Dataset licences remain
+code in this package is released under the MIT + NO CLAUDE License. Dataset licences remain
 separate and are not relicensed by this repository.
 
 Public repository: https://github.com/beluug/NyquistGuard-TSC
